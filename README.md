@@ -1,7 +1,7 @@
-[![GitHub release](https://img.shields.io/github/release/PatrickBaus/docker_ssh_tunnel.svg)](../../releases/latest)
-[![CI workflow](https://img.shields.io/github/actions/workflow/status/PatrickBaus/docker_ssh_tunnel/ci.yml?branch=master&label=ci&logo=github)](../../actions?workflow=ci)
+[![GitHub release](https://img.shields.io/github/release/PatrickBaus/docker_ssh_tunnel.svg)](https://github.com/PatrickBaus/docker_ssh_tunnel/releases/latest)
+[![CI](https://github.com/PatrickBaus/docker_ssh_tunnel/actions/workflows/ci.yml/badge.svg)](https://github.com/PatrickBaus/docker_ssh_tunnel/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
-[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)](../../pkgs/container/docker_ssh_tunnel)
+[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)](https://github.com/PatrickBaus/docker_ssh_tunnel/pkgs/container/docker_ssh_tunnel)
 # Docker SSH Tunnel
 A lightweight SSH tunnel container to connect services between remote sites. It is used to forward a port from a remote
 server behind a secure SSH endpoint.
