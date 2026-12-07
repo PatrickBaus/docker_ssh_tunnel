@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL maintainer="Patrick Baus <patrick.baus@physik.tu-darmstadt.de>"
 LABEL description="SSH Tunnel"
 
